@@ -56,8 +56,6 @@ export default defineNuxtConfig({
     optimizeDeps: {
       include: [
         '@mdi/js',
-        '@unhead/schema-org/vue',
-        '@vue/devtools-core',
         '@vue/devtools-kit',
         'vee-validate',
       ]
